@@ -1,0 +1,5583 @@
+[
+  {
+    "id": "H0001",
+    "image": "images/H0001.jpg",
+    "claim": "A woman complains from the swimming pool.",
+    "coord_width": 595.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          150.0,
+          137.0,
+          352.0,
+          469.0
+        ]
+      },
+      {
+        "role": "source",
+        "box_xyxy": [
+          1.0,
+          179.0,
+          595.0,
+          471.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0002",
+    "image": "images/H0002.jpg",
+    "claim": "3 toilets are here.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          145.62,
+          223.28,
+          240.54000000000002,
+          421.75
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          38.69,
+          262.75,
+          148.85,
+          413.85
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          342.8,
+          202.16,
+          489.5,
+          442.53
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          486.12,
+          289.96,
+          571.83,
+          419.93999999999994
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0003",
+    "image": "images/H0003.jpg",
+    "claim": "There are 6 vases.",
+    "coord_width": 640.0,
+    "coord_height": 371.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          170.51,
+          5.94,
+          266.68,
+          283.07
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          277.62,
+          85.87,
+          376.0,
+          275.12
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          392.35,
+          198.71,
+          461.66,
+          287.27
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          441.59,
+          157.74,
+          528.66,
+          279.3
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          541.08,
+          195.92,
+          613.61,
+          293.46999999999997
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          43.35,
+          114.22,
+          181.75,
+          277.62
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0004",
+    "image": "images/H0004.jpg",
+    "claim": "The beef is to the right of the fork.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          113.0,
+          181.0,
+          225.0,
+          354.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          251.0,
+          200.0,
+          373.0,
+          430.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0005",
+    "image": "images/H0005.jpg",
+    "claim": "A man tugs his nail.",
+    "coord_width": 769.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          118.0,
+          9.0,
+          767.0,
+          512.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          553.0,
+          291.0,
+          567.0,
+          310.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0006",
+    "image": "images/H0006.jpg",
+    "claim": "The pizza is to the right of the fork.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          238.0,
+          278.0,
+          500.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          269.0,
+          263.0,
+          333.0,
+          436.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0007",
+    "image": "images/H0007.jpg",
+    "claim": "The word displayed in big letters on the screen is \"danoo\".",
+    "coord_width": 768.0,
+    "coord_height": 842.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          104.22,
+          310.25,
+          688.48,
+          504.19
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0008",
+    "image": "images/H0008.jpg",
+    "claim": "A man unveils the limestone.",
+    "coord_width": 682.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          22.0,
+          0.0,
+          348.0,
+          510.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          275.0,
+          279.0,
+          510.0,
+          427.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0009",
+    "image": "images/H0009.jpg",
+    "claim": "There are 1 apples.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          156.23,
+          163.58,
+          433.58000000000004,
+          447.74
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          292.27,
+          0.11,
+          528.3399999999999,
+          238.42000000000002
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0010",
+    "image": "images/H0010.jpg",
+    "claim": "The last word on this page is \"joy\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          554.41,
+          567.54,
+          594.27,
+          590.17
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0011",
+    "image": "images/H0011.jpg",
+    "claim": "There is a blanket.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          5.0,
+          332.0,
+          369.0,
+          494.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0012",
+    "image": "images/H0012.jpg",
+    "claim": "The forks are to the right of the plate.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          221.0,
+          86.0,
+          410.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          44.0,
+          208.0,
+          360.0,
+          427.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0013",
+    "image": "images/H0013.jpg",
+    "claim": "The basket is circular.",
+    "coord_width": 500.0,
+    "coord_height": 332.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          238.33333333333334,
+          175.0,
+          279.3333333333333,
+          230.16666666666666
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0014",
+    "image": "images/H0014.jpg",
+    "claim": "There is a taxi.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          167.0,
+          97.0,
+          299.0,
+          395.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0015",
+    "image": "images/H0015.jpg",
+    "claim": "The beak is pointy.",
+    "coord_width": 500.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          306.66666666666663,
+          198.33333333333334,
+          364.3333333333333,
+          251.83333333333334
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0016",
+    "image": "images/H0016.jpg",
+    "claim": "The onion is to the right of the carrot.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          155.0,
+          279.0,
+          358.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          230.0,
+          186.0,
+          332.0,
+          319.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0017",
+    "image": "images/H0017.jpg",
+    "claim": "There is a tie.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          140.0,
+          10.0,
+          338.0,
+          80.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0018",
+    "image": "images/H0018.jpg",
+    "claim": "The box is empty.",
+    "coord_width": 375.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          2.0,
+          312.0,
+          374.0,
+          499.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0019",
+    "image": "images/H0019.jpg",
+    "claim": "This sign is warning.",
+    "coord_width": 375.0,
+    "coord_height": 500.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0020",
+    "image": "images/H0020.jpg",
+    "claim": "The comforter is to the left of the curtain.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          65.0,
+          188.0,
+          379.0,
+          375.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          0.0,
+          0.0,
+          46.0,
+          335.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0021",
+    "image": "images/H0021.jpg",
+    "claim": "The cleaning bottles are placed on the tub wall for convivence.",
+    "coord_width": 480.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0022",
+    "image": "images/H0022.jpg",
+    "claim": "A man shouts at my ear.",
+    "coord_width": 544.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          101.0,
+          50.0,
+          542.0,
+          511.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          225.0,
+          209.0,
+          249.0,
+          237.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0023",
+    "image": "images/H0023.jpg",
+    "claim": "The letter in between the blocks is \"p\".",
+    "coord_width": 1024.0,
+    "coord_height": 680.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          491.05,
+          410.67,
+          538.85,
+          438.91
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0024",
+    "image": "images/H0024.jpg",
+    "claim": "They are both trying to kick the ball is stolen.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0025",
+    "image": "images/H0025.jpg",
+    "claim": "A woman skates on an ice skate.",
+    "coord_width": 512.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          52.0,
+          33.0,
+          446.0,
+          481.0
+        ]
+      },
+      {
+        "role": "vehicle",
+        "box_xyxy": [
+          132.0,
+          312.0,
+          445.0,
+          480.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0026",
+    "image": "images/H0026.jpg",
+    "claim": "The zebra is behind the fence.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          91.0,
+          4.0,
+          373.0,
+          369.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          0.0,
+          1.0,
+          168.0,
+          97.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0027",
+    "image": "images/H0027.jpg",
+    "claim": "The sport associated with the person involved in is surfing.",
+    "coord_width": 612.0,
+    "coord_height": 612.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0028",
+    "image": "images/H0028.jpg",
+    "claim": "The title of this page is \"checkpoint\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          499.46,
+          145.83,
+          599.16,
+          167.23000000000002
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0029",
+    "image": "images/H0029.jpg",
+    "claim": "The frame is curved.",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          40.96,
+          66.56,
+          260.41333333333336,
+          461.8
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0030",
+    "image": "images/H0030.jpg",
+    "claim": "There are 4 planes.",
+    "coord_width": 640.0,
+    "coord_height": 426.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          78.96,
+          251.33,
+          250.23000000000002,
+          312.63
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          241.24,
+          276.9,
+          413.56,
+          318.05999999999995
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          398.22,
+          234.07,
+          620.61,
+          321.28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0031",
+    "image": "images/H0031.jpg",
+    "claim": "The text written above the man's head is \"the\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          414.73,
+          285.9,
+          465.03000000000003,
+          316.57
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0032",
+    "image": "images/H0032.jpg",
+    "claim": "A male child bites the fish.",
+    "coord_width": 512.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          148.0,
+          139.0,
+          444.0,
+          483.0
+        ]
+      },
+      {
+        "role": "victim",
+        "box_xyxy": [
+          385.0,
+          186.0,
+          436.0,
+          282.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0033",
+    "image": "images/H0033.jpg",
+    "claim": "1 dogs are in the picture.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          105.63,
+          108.76,
+          318.40999999999997,
+          212.88
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0034",
+    "image": "images/H0034.jpg",
+    "claim": "The microwave is above an oven.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          211.0,
+          135.0,
+          271.0,
+          172.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          200.0,
+          200.0,
+          281.0,
+          311.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0035",
+    "image": "images/H0035.jpg",
+    "claim": "There are 5 benches.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          338.6,
+          97.42,
+          485.16,
+          190.68
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          488.49,
+          97.53,
+          560.64,
+          177.46
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          180.13,
+          95.82,
+          344.09000000000003,
+          187.51
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          98.77,
+          95.54,
+          202.86,
+          113.45
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.95,
+          91.82,
+          68.25,
+          148.01
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0036",
+    "image": "images/H0036.jpg",
+    "claim": "There is a cow.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          261.0,
+          193.0,
+          317.0,
+          306.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0037",
+    "image": "images/H0037.jpg",
+    "claim": "There is a lamb.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          280.0,
+          166.0,
+          394.0,
+          304.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0038",
+    "image": "images/H0038.jpg",
+    "claim": "There are 3 surfboards.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          275.39,
+          269.63,
+          376.14,
+          347.36
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          352.39,
+          48.99,
+          536.61,
+          85.08000000000001
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          153.28,
+          69.23,
+          229.09,
+          86.5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0039",
+    "image": "images/H0039.jpg",
+    "claim": "The large black object is used for eating.",
+    "coord_width": 640.0,
+    "coord_height": 419.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0040",
+    "image": "images/H0040.jpg",
+    "claim": "The year on this sign is \"2005\".",
+    "coord_width": 1024.0,
+    "coord_height": 584.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          629.63,
+          180.37,
+          699.92,
+          206.83
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0041",
+    "image": "images/H0041.jpg",
+    "claim": "The box is cardboard.",
+    "coord_width": 500.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          30.0,
+          135.0,
+          391.0,
+          430.16666666666663
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0042",
+    "image": "images/H0042.jpg",
+    "claim": "A man shelves a bottle.",
+    "coord_width": 911.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          295.0,
+          35.0,
+          668.0,
+          511.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          281.0,
+          170.0,
+          678.0,
+          256.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0043",
+    "image": "images/H0043.jpg",
+    "claim": "There is a bat.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          226.0,
+          53.0,
+          284.0,
+          195.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0044",
+    "image": "images/H0044.jpg",
+    "claim": "The electronic device in this room is used for watching.",
+    "coord_width": 640.0,
+    "coord_height": 425.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0045",
+    "image": "images/H0045.jpg",
+    "claim": "When it is dark at night, the boats will use moonlight as navigation.",
+    "coord_width": 640.0,
+    "coord_height": 574.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0046",
+    "image": "images/H0046.jpg",
+    "claim": "The bed is to the left of the bookcase.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          32.0,
+          108.0,
+          374.0,
+          493.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          384.0,
+          98.0,
+          500.0,
+          379.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0047",
+    "image": "images/H0047.jpg",
+    "claim": "There is a motorcycle.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          67.0,
+          32.0,
+          443.0,
+          283.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0048",
+    "image": "images/H0048.jpg",
+    "claim": "The number seen on the plane is \"422\".",
+    "coord_width": 1024.0,
+    "coord_height": 682.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          430.6,
+          357.61,
+          889.56,
+          612.59
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0049",
+    "image": "images/H0049.jpg",
+    "claim": "There is a briefcase.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          141.0,
+          165.0,
+          190.0,
+          190.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0050",
+    "image": "images/H0050.jpg",
+    "claim": "The last word on this billboard is \"ink\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          822.23,
+          425.64,
+          860.23,
+          461.14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0051",
+    "image": "images/H0051.jpg",
+    "claim": "The board is rectangular.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          4.166666666666667,
+          3.3333333333333335,
+          94.33333333333334,
+          113.5
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0052",
+    "image": "images/H0052.jpg",
+    "claim": "There is a skateboard.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          49.0,
+          104.0,
+          123.0,
+          358.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0053",
+    "image": "images/H0053.jpg",
+    "claim": "There are 2 sheep.",
+    "coord_width": 461.0,
+    "coord_height": 640.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          139.21,
+          419.42,
+          287.86,
+          521.57
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          63.31,
+          389.51,
+          214.71,
+          535.4
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0054",
+    "image": "images/H0054.jpg",
+    "claim": "The bridge is in front of the dog.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          159.0,
+          111.0,
+          407.0,
+          165.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          328.0,
+          161.0,
+          500.0,
+          292.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0055",
+    "image": "images/H0055.jpg",
+    "claim": "The wall is jagged.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          3.0,
+          0.0,
+          482.0,
+          273.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0056",
+    "image": "images/H0056.jpg",
+    "claim": "There is a bridge.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          11.0,
+          25.0,
+          316.0,
+          107.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0057",
+    "image": "images/H0057.jpg",
+    "claim": "A man rots on the ground.",
+    "coord_width": 640.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          3.0,
+          101.0,
+          637.0,
+          490.0
+        ]
+      },
+      {
+        "role": "contact",
+        "box_xyxy": [
+          0.0,
+          268.0,
+          639.0,
+          512.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0058",
+    "image": "images/H0058.jpg",
+    "claim": "The laptop is to the left of a keyboard.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          536.0,
+          302.0,
+          788.0,
+          516.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          221.0,
+          455.0,
+          536.0,
+          523.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0059",
+    "image": "images/H0059.jpg",
+    "claim": "The phone number is \"nc799h\".",
+    "coord_width": 1024.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          402.07,
+          751.45,
+          634.16,
+          792.09
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0060",
+    "image": "images/H0060.jpg",
+    "claim": "There are 5 zebras.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          51.7,
+          67.98,
+          207.76,
+          399.24
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          183.41,
+          37.35,
+          348.66999999999996,
+          377.42
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          219.77,
+          189.64,
+          306.51,
+          402.65999999999997
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          372.31,
+          40.3,
+          567.09,
+          379.98
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          456.32,
+          41.37,
+          510.39,
+          125.49000000000001
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          245.15,
+          122.49,
+          384.71000000000004,
+          408.89
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0061",
+    "image": "images/H0061.jpg",
+    "claim": "There are 5 carrots.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          80.06,
+          83.43,
+          137.36,
+          241.85
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          146.63,
+          64.89,
+          208.15,
+          208.14999999999998
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          169.46,
+          83.97,
+          239.93,
+          202.26
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          135.67,
+          80.27,
+          171.91,
+          246.27999999999997
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          45.51,
+          94.24,
+          110.38999999999999,
+          192.83999999999997
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0062",
+    "image": "images/H0062.jpg",
+    "claim": "There is a bag.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          6.0,
+          498.0,
+          318.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0063",
+    "image": "images/H0063.jpg",
+    "claim": "The man is repairing something on the ground.",
+    "coord_width": 500.0,
+    "coord_height": 329.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0064",
+    "image": "images/H0064.jpg",
+    "claim": "The boy is in front of a fence.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          47.0,
+          37.0,
+          294.0,
+          292.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          0.0,
+          139.0,
+          499.0,
+          332.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0065",
+    "image": "images/H0065.jpg",
+    "claim": "The cow is to the right of the woman.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          241.0,
+          114.0,
+          404.0,
+          232.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          63.0,
+          72.0,
+          153.0,
+          349.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0066",
+    "image": "images/H0066.jpg",
+    "claim": "The letter on the bottle is \"m\".",
+    "coord_width": 768.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          205.46,
+          522.01,
+          229.75,
+          564.81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0067",
+    "image": "images/H0067.jpg",
+    "claim": "The letter next to j on the keyboard is \"k\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          915.75,
+          99.19,
+          928.93,
+          113.9
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0068",
+    "image": "images/H0068.jpg",
+    "claim": "There is a elephant.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          1.0,
+          0.0,
+          499.0,
+          374.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0069",
+    "image": "images/H0069.jpg",
+    "claim": "The number of planes visible in the image is 5.",
+    "coord_width": 640.0,
+    "coord_height": 428.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          266.43,
+          129.26,
+          296.75,
+          170.57999999999998
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          279.59,
+          209.37,
+          315.02,
+          229.48000000000002
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          317.63,
+          185.75,
+          348.49,
+          217.59
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          330.64,
+          210.53,
+          363.16999999999996,
+          243.07
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          226.36,
+          144.96,
+          256.5,
+          166.23000000000002
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0070",
+    "image": "images/H0070.jpg",
+    "claim": "Someone would use the objects above the stove for seasoning.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0071",
+    "image": "images/H0071.jpg",
+    "claim": "6 clocks are here.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          296.4,
+          222.79,
+          331.39,
+          256.49
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          389.15,
+          225.88,
+          421.71,
+          254.04
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          206.16,
+          224.19,
+          238.84,
+          254.22
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          115.96,
+          226.9,
+          145.62,
+          255.21
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          468.97,
+          220.57,
+          516.69,
+          260.7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0072",
+    "image": "images/H0072.jpg",
+    "claim": "There are 5 pizzas.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          18.68,
+          85.44,
+          203.96,
+          295.37
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          183.71,
+          196.21,
+          388.19,
+          412.72
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          412.74,
+          0.4,
+          611.77,
+          200.16
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          386.44,
+          199.43,
+          610.89,
+          419.18
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          197.42,
+          6.32,
+          402.6,
+          195.98
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0073",
+    "image": "images/H0073.jpg",
+    "claim": "The building is in front of the bus.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          5.0,
+          290.0,
+          113.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          2.0,
+          83.0,
+          432.0,
+          270.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0074",
+    "image": "images/H0074.jpg",
+    "claim": "A woman kneels into a toilet.",
+    "coord_width": 1024.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          395.0,
+          21.0,
+          767.0,
+          511.0
+        ]
+      },
+      {
+        "role": "target",
+        "box_xyxy": [
+          750.0,
+          177.0,
+          817.0,
+          288.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0075",
+    "image": "images/H0075.jpg",
+    "claim": "There is a computer mouse.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          30.0,
+          54.0,
+          486.0,
+          342.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0076",
+    "image": "images/H0076.jpg",
+    "claim": "The number of giraffe visible in the image is 1.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          67.17,
+          118.82,
+          157.37,
+          247.4
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          321.78,
+          129.82,
+          390.12,
+          240.14
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0077",
+    "image": "images/H0077.jpg",
+    "claim": "The figure is above a clock.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          163.0,
+          10.0,
+          201.0,
+          129.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          63.0,
+          159.0,
+          301.0,
+          381.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0078",
+    "image": "images/H0078.jpg",
+    "claim": "The net is in front of the player.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          143.0,
+          500.0,
+          357.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          187.0,
+          47.0,
+          380.0,
+          498.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0079",
+    "image": "images/H0079.jpg",
+    "claim": "There is a tie.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          199.0,
+          222.0,
+          254.0,
+          480.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0080",
+    "image": "images/H0080.jpg",
+    "claim": "The curtain is to the right of a pillow.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          99.0,
+          0.0,
+          314.0,
+          323.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          6.0,
+          280.0,
+          139.0,
+          343.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0081",
+    "image": "images/H0081.jpg",
+    "claim": "The word depicted before the number is \"atl\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          418.09,
+          304.48,
+          478.32,
+          335.93
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0082",
+    "image": "images/H0082.jpg",
+    "claim": "A person floats in a picture.",
+    "coord_width": 670.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          243.0,
+          99.0,
+          666.0,
+          511.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          236.0,
+          62.0,
+          413.0,
+          147.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0083",
+    "image": "images/H0083.jpg",
+    "claim": "The wing is large.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          144.0,
+          37.0,
+          369.0,
+          262.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0084",
+    "image": "images/H0084.jpg",
+    "claim": "3 teddy bears are in the picture.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          363.67,
+          108.43,
+          483.61,
+          230.29000000000002
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          366.55,
+          225.31,
+          513.36,
+          389.39
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          134.77,
+          180.42,
+          217.72000000000003,
+          291.96999999999997
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0085",
+    "image": "images/H0085.jpg",
+    "claim": "The three letters on the label to the far left are \"tve\".",
+    "coord_width": 1024.0,
+    "coord_height": 731.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          80.32,
+          238.4,
+          248.95,
+          411.85
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0086",
+    "image": "images/H0086.jpg",
+    "claim": "A mosquito sucks at my skin.",
+    "coord_width": 913.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          152.0,
+          71.0,
+          766.0,
+          506.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          0.0,
+          36.0,
+          912.0,
+          511.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0087",
+    "image": "images/H0087.jpg",
+    "claim": "The water is rough.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          4.166666666666667,
+          1.6666666666666667,
+          496.83333333333337,
+          326.8333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0088",
+    "image": "images/H0088.jpg",
+    "claim": "There are 4 ties.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          338.91,
+          101.65,
+          376.15000000000003,
+          248.39000000000001
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          505.72,
+          109.34,
+          547.07,
+          267.22
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          165.63,
+          81.95,
+          202.97,
+          281.09
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0089",
+    "image": "images/H0089.jpg",
+    "claim": "This store is comic.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0090",
+    "image": "images/H0090.jpg",
+    "claim": "The wave is huge.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          133.33333333333334,
+          471.8333333333333,
+          171.83333333333334
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0091",
+    "image": "images/H0091.jpg",
+    "claim": "There is a skateboard.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          197.0,
+          47.0,
+          360.0,
+          372.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0092",
+    "image": "images/H0092.jpg",
+    "claim": "There are 2 birds.",
+    "coord_width": 640.0,
+    "coord_height": 479.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          214.37,
+          168.31,
+          287.19,
+          357.74
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          81.04,
+          177.96,
+          185.02,
+          322.15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0093",
+    "image": "images/H0093.jpg",
+    "claim": "The number on the plane fin is \"n197ae\".",
+    "coord_width": 1024.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          571.92,
+          396.78,
+          687.1999999999999,
+          438.68999999999994
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0094",
+    "image": "images/H0094.jpg",
+    "claim": "There is a dog.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          228.0,
+          296.0,
+          375.0,
+          500.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0095",
+    "image": "images/H0095.jpg",
+    "claim": "There are 4 cats.",
+    "coord_width": 640.0,
+    "coord_height": 478.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          219.22,
+          101.69,
+          403.15,
+          382.93
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          335.39,
+          0.18,
+          639.95,
+          368.64
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          73.25,
+          209.82,
+          314.11
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0096",
+    "image": "images/H0096.jpg",
+    "claim": "Someone would sit at this table to to eat.",
+    "coord_width": 640.0,
+    "coord_height": 443.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0097",
+    "image": "images/H0097.jpg",
+    "claim": "The word printed under \"shibuya beer\" on this label is \"energy\".",
+    "coord_width": 1022.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          765.65,
+          781.13,
+          899.75,
+          823.86
+        ]
+      },
+      {
+        "role": "text",
+        "box_xyxy": [
+          141.54,
+          786.75,
+          248.60999999999999,
+          822.58
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0098",
+    "image": "images/H0098.jpg",
+    "claim": "The television is above the fireplace.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          111.0,
+          64.0,
+          200.0,
+          134.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          70.0,
+          147.0,
+          206.0,
+          291.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0099",
+    "image": "images/H0099.jpg",
+    "claim": "The time it is \"19:53\".",
+    "coord_width": 1024.0,
+    "coord_height": 680.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          372.09,
+          168.78,
+          465.84999999999997,
+          218.36
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0100",
+    "image": "images/H0100.jpg",
+    "claim": "The cheese is to the right of a fork.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          184.0,
+          172.0,
+          422.0,
+          322.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          31.0,
+          192.0,
+          180.0,
+          285.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0101",
+    "image": "images/H0101.jpg",
+    "claim": "The id number on the tail of the plane is \"513\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          847.28,
+          334.13,
+          884.98,
+          360.23
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0102",
+    "image": "images/H0102.jpg",
+    "claim": "This cuisine is chinese.",
+    "coord_width": 640.0,
+    "coord_height": 479.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0103",
+    "image": "images/H0103.jpg",
+    "claim": "The building is in front of the girl.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          44.0,
+          374.0,
+          499.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          206.0,
+          353.0,
+          367.0,
+          500.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0104",
+    "image": "images/H0104.jpg",
+    "claim": "There is a traffic light.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          265.0,
+          67.0,
+          310.0,
+          287.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0105",
+    "image": "images/H0105.jpg",
+    "claim": "The tree trunk is thin.",
+    "coord_width": 500.0,
+    "coord_height": 418.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          45.0,
+          0.0,
+          81.0,
+          200.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0106",
+    "image": "images/H0106.jpg",
+    "claim": "There are 2 cakes.",
+    "coord_width": 640.0,
+    "coord_height": 426.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          111.3,
+          43.66,
+          455.74,
+          414.97
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0107",
+    "image": "images/H0107.jpg",
+    "claim": "A parent scolds a child.",
+    "coord_width": 768.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          380.0,
+          52.0,
+          735.0,
+          512.0
+        ]
+      },
+      {
+        "role": "victim",
+        "box_xyxy": [
+          62.0,
+          20.0,
+          628.0,
+          512.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0108",
+    "image": "images/H0108.jpg",
+    "claim": "A father scolds his child.",
+    "coord_width": 772.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          342.0,
+          0.0,
+          771.0,
+          462.0
+        ]
+      },
+      {
+        "role": "victim",
+        "box_xyxy": [
+          235.0,
+          220.0,
+          478.0,
+          512.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0109",
+    "image": "images/H0109.jpg",
+    "claim": "The time displayed on the microwave is \"2:26\".",
+    "coord_width": 1024.0,
+    "coord_height": 678.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          626.43,
+          431.88,
+          658.13,
+          445.88
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0110",
+    "image": "images/H0110.jpg",
+    "claim": "Word starts the title of the building is \"the\".",
+    "coord_width": 1024.0,
+    "coord_height": 765.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          284.46,
+          280.22,
+          459.88,
+          419.51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0111",
+    "image": "images/H0111.jpg",
+    "claim": "There is a plate.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          172.0,
+          263.0,
+          430.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0112",
+    "image": "images/H0112.jpg",
+    "claim": "The boats moving through the water are sailboats.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0113",
+    "image": "images/H0113.jpg",
+    "claim": "The tower is in front of the tree.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          11.0,
+          33.0,
+          247.0,
+          332.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          2.0,
+          72.0,
+          108.0,
+          332.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0114",
+    "image": "images/H0114.jpg",
+    "claim": "A buck chases after the deer.",
+    "coord_width": 698.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          441.0,
+          192.0,
+          627.0,
+          278.0
+        ]
+      },
+      {
+        "role": "chasee",
+        "box_xyxy": [
+          285.0,
+          197.0,
+          424.0,
+          282.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0115",
+    "image": "images/H0115.jpg",
+    "claim": "The rug is to the left of a toilet.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          185.0,
+          922.0,
+          552.0,
+          1024.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          533.0,
+          884.0,
+          679.0,
+          1023.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0116",
+    "image": "images/H0116.jpg",
+    "claim": "The couch is floral.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          235.83333333333334,
+          233.33333333333334,
+          495.16666666666663,
+          375.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0117",
+    "image": "images/H0117.jpg",
+    "claim": "The year on the podium is \"2009\".",
+    "coord_width": 680.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          354.74,
+          929.52,
+          382.75,
+          943.8
+        ]
+      },
+      {
+        "role": "text",
+        "box_xyxy": [
+          261.75,
+          462.34,
+          331.95,
+          497.7
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0118",
+    "image": "images/H0118.jpg",
+    "claim": "There is a fence.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          313.0,
+          95.0,
+          339.0,
+          121.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0119",
+    "image": "images/H0119.jpg",
+    "claim": "The sink is above the tap.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          213.0,
+          165.0,
+          304.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          52.0,
+          209.0,
+          95.0,
+          250.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0120",
+    "image": "images/H0120.jpg",
+    "claim": "There are 1 zebras.",
+    "coord_width": 500.0,
+    "coord_height": 334.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          12.01,
+          43.53,
+          300.21999999999997,
+          240.18
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          285.75,
+          45.05,
+          428.24,
+          314.21000000000004
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0121",
+    "image": "images/H0121.jpg",
+    "claim": "The street is smooth.",
+    "coord_width": 311.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          226.51166666666668,
+          310.89,
+          415.075
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0122",
+    "image": "images/H0122.jpg",
+    "claim": "The shirt is plaid.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          327.0,
+          35.0,
+          459.0,
+          194.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0123",
+    "image": "images/H0123.jpg",
+    "claim": "The last word in the white boxes on the bottom of the screen is \"fans\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          619.21,
+          418.92,
+          645.7900000000001,
+          429.22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0124",
+    "image": "images/H0124.jpg",
+    "claim": "A lion spears an animal.",
+    "coord_width": 690.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          223.0,
+          125.0,
+          381.0,
+          281.0
+        ]
+      },
+      {
+        "role": "hunted",
+        "box_xyxy": [
+          275.0,
+          192.0,
+          587.0,
+          398.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0125",
+    "image": "images/H0125.jpg",
+    "claim": "The ocean is above the surfboard.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          1.0,
+          496.0,
+          331.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          118.0,
+          115.0,
+          180.0,
+          140.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0126",
+    "image": "images/H0126.jpg",
+    "claim": "The red and white object is used for stopping fires.",
+    "coord_width": 482.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0127",
+    "image": "images/H0127.jpg",
+    "claim": "The water is in front of the elephant.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          2.0,
+          299.0,
+          212.0,
+          349.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          75.0,
+          31.0,
+          460.0,
+          364.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0128",
+    "image": "images/H0128.jpg",
+    "claim": "There is a mouse pad.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          246.0,
+          239.0,
+          271.0,
+          273.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0129",
+    "image": "images/H0129.jpg",
+    "claim": "The trees are below an airplane.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          2.0,
+          603.0,
+          1023.0,
+          746.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          214.0,
+          189.0,
+          435.0,
+          275.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0130",
+    "image": "images/H0130.jpg",
+    "claim": "The doors is wooden.",
+    "coord_width": 800.0,
+    "coord_height": 600.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          222.66666666666666,
+          126.66666666666666,
+          313.0,
+          394.33333333333326
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0131",
+    "image": "images/H0131.jpg",
+    "claim": "The number shown on top is \"449\".",
+    "coord_width": 1024.0,
+    "coord_height": 821.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          301.52,
+          82.96,
+          370.06,
+          113.71
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0132",
+    "image": "images/H0132.jpg",
+    "claim": "A mime encourages happiness.",
+    "coord_width": 800.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          282.0,
+          19.0,
+          799.0,
+          512.0
+        ]
+      },
+      {
+        "role": "imitation",
+        "box_xyxy": [
+          489.0,
+          259.0,
+          559.0,
+          283.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0133",
+    "image": "images/H0133.jpg",
+    "claim": "The shirt is white.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          151.0,
+          0.0,
+          296.0,
+          39.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0134",
+    "image": "images/H0134.jpg",
+    "claim": "The tent is small.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          242.0,
+          292.0,
+          339.0,
+          364.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0135",
+    "image": "images/H0135.jpg",
+    "claim": "The website information is \"www.solids.nl\".",
+    "coord_width": 1024.0,
+    "coord_height": 768.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          532.16,
+          630.69,
+          682.26,
+          659.45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0136",
+    "image": "images/H0136.jpg",
+    "claim": "The salad is small.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          10.0,
+          134.16666666666666,
+          176.83333333333334,
+          294.3333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0137",
+    "image": "images/H0137.jpg",
+    "claim": "A seed recovers from the cup.",
+    "coord_width": 512.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          2.0,
+          306.0,
+          402.0,
+          510.0
+        ]
+      },
+      {
+        "role": "source",
+        "box_xyxy": [
+          15.0,
+          327.0,
+          142.0,
+          453.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0138",
+    "image": "images/H0138.jpg",
+    "claim": "The shirt is plaid.",
+    "coord_width": 382.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          75.0,
+          129.0,
+          218.0,
+          299.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0139",
+    "image": "images/H0139.jpg",
+    "claim": "The bread is to the left of a spoon.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          61.0,
+          57.0,
+          350.0,
+          287.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          306.0,
+          36.0,
+          498.0,
+          186.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0140",
+    "image": "images/H0140.jpg",
+    "claim": "The bag is fabric.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          325.8333333333333,
+          17.5,
+          379.33333333333337,
+          77.66666666666666
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0141",
+    "image": "images/H0141.jpg",
+    "claim": "A cow wrinkles its fur.",
+    "coord_width": 1612.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          186.0,
+          7.0,
+          1236.0,
+          512.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          664.0,
+          265.0,
+          742.0,
+          313.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0142",
+    "image": "images/H0142.jpg",
+    "claim": "A woman reassures her daughter.",
+    "coord_width": 628.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          127.0,
+          141.0,
+          523.0,
+          511.0
+        ]
+      },
+      {
+        "role": "coagent",
+        "box_xyxy": [
+          138.0,
+          3.0,
+          460.0,
+          508.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0143",
+    "image": "images/H0143.jpg",
+    "claim": "There are 7 elephants.",
+    "coord_width": 640.0,
+    "coord_height": 426.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          230.24,
+          166.3,
+          307.8,
+          293.11
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          358.43,
+          143.94,
+          482.69,
+          309.14
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          410.77,
+          117.04,
+          515.98,
+          233.24
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          538.63,
+          133.78,
+          614.41,
+          236.6
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          148.82,
+          134.66,
+          366.1,
+          288.97
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          502.98,
+          180.3,
+          564.47,
+          237.67000000000002
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          4.96,
+          120.74,
+          85.77,
+          243.67000000000002
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0144",
+    "image": "images/H0144.jpg",
+    "claim": "The truck is in front of the house.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          63.0,
+          89.0,
+          405.0,
+          316.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          278.0,
+          58.0,
+          494.0,
+          235.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0145",
+    "image": "images/H0145.jpg",
+    "claim": "The bird in the picture is a sparrow.",
+    "coord_width": 359.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0146",
+    "image": "images/H0146.jpg",
+    "claim": "There is meat.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          179.0,
+          229.0,
+          436.0,
+          322.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0147",
+    "image": "images/H0147.jpg",
+    "claim": "7 pizzas are shown.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          124.75,
+          94.42,
+          338.33000000000004,
+          158.28
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          214.05,
+          277.27,
+          515.73,
+          400.38
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          229.82,
+          211.41,
+          512.41,
+          377.35
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          113.06,
+          51.09,
+          306.27,
+          124.06
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          120.68,
+          86.86,
+          317.56,
+          143.31
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          140.71,
+          143.43,
+          320.26,
+          166.87
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0148",
+    "image": "images/H0148.jpg",
+    "claim": "The skin is smooth.",
+    "coord_width": 500.0,
+    "coord_height": 332.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          49.166666666666664,
+          4.166666666666667,
+          407.6666666666667,
+          331.8333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0149",
+    "image": "images/H0149.jpg",
+    "claim": "The time in this photo is \"10:40\".",
+    "coord_width": 1024.0,
+    "coord_height": 681.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          883.03,
+          18.96,
+          976.0,
+          73.28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0150",
+    "image": "images/H0150.jpg",
+    "claim": "The purpose of the fence is restrain fans.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0151",
+    "image": "images/H0151.jpg",
+    "claim": "The cutting board is above a hot dog.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          201.0,
+          374.0,
+          499.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          65.0,
+          84.0,
+          335.0,
+          381.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0152",
+    "image": "images/H0152.jpg",
+    "claim": "The flooring is hardwood.",
+    "coord_width": 326.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          215.70333333333332,
+          400.43666666666667,
+          312.87333333333333,
+          434.58000000000004
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0153",
+    "image": "images/H0153.jpg",
+    "claim": "There is a clock.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          0.0,
+          500.0,
+          306.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0154",
+    "image": "images/H0154.jpg",
+    "claim": "This location is tropical.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0155",
+    "image": "images/H0155.jpg",
+    "claim": "The website is \"quiltycompany.com\".",
+    "coord_width": 1024.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          437.31,
+          931.85,
+          925.1600000000001,
+          973.86
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0156",
+    "image": "images/H0156.jpg",
+    "claim": "There is a frisbee.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          28.0,
+          499.0,
+          209.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0157",
+    "image": "images/H0157.jpg",
+    "claim": "The hair is straight.",
+    "coord_width": 375.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          110.625,
+          135.625,
+          236.00000000000003,
+          262.25
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0158",
+    "image": "images/H0158.jpg",
+    "claim": "The year imprinted on this coin is \"2001\".",
+    "coord_width": 1020.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          89.34,
+          574.77,
+          272.46000000000004,
+          657.15
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0159",
+    "image": "images/H0159.jpg",
+    "claim": "A watchman guards a parking lot.",
+    "coord_width": 512.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          53.0,
+          240.0,
+          511.0,
+          607.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          1.0,
+          4.0,
+          509.0,
+          682.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0160",
+    "image": "images/H0160.jpg",
+    "claim": "There is a strawberry.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          146.0,
+          205.0,
+          204.0,
+          269.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0161",
+    "image": "images/H0161.jpg",
+    "claim": "The divider is small.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          273.3333333333333,
+          6.666666666666667,
+          329.3333333333333,
+          334.3333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0162",
+    "image": "images/H0162.jpg",
+    "claim": "There is a bike.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          200.0,
+          187.0,
+          408.0,
+          301.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0163",
+    "image": "images/H0163.jpg",
+    "claim": "The date on the sign is \"6/17/14\".",
+    "coord_width": 1024.0,
+    "coord_height": 765.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          251.33,
+          208.57,
+          268.68,
+          261.07
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0164",
+    "image": "images/H0164.jpg",
+    "claim": "This food is meat.",
+    "coord_width": 480.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0165",
+    "image": "images/H0165.jpg",
+    "claim": "4 people are in this picture.",
+    "coord_width": 640.0,
+    "coord_height": 426.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          279.53,
+          184.28,
+          468.65999999999997,
+          335.06
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          334.47,
+          116.73,
+          560.61,
+          326.08
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          114.43,
+          1.68,
+          174.05,
+          197.85
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0166",
+    "image": "images/H0166.jpg",
+    "claim": "There is soup.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          149.0,
+          106.0,
+          363.0,
+          257.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0167",
+    "image": "images/H0167.jpg",
+    "claim": "The fence is white.",
+    "coord_width": 500.0,
+    "coord_height": 345.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          179.16666666666666,
+          0.0,
+          499.33333333333337,
+          50.166666666666664
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0168",
+    "image": "images/H0168.jpg",
+    "claim": "The laptop is silver.",
+    "coord_width": 1024.0,
+    "coord_height": 706.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          603.0,
+          467.0,
+          890.0,
+          590.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0169",
+    "image": "images/H0169.jpg",
+    "claim": "The kite is huge.",
+    "coord_width": 333.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          112.0,
+          89.0,
+          223.0,
+          268.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0170",
+    "image": "images/H0170.jpg",
+    "claim": "The number on the keyboard is \"7\".",
+    "coord_width": 765.0,
+    "coord_height": 1024.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          17.07,
+          701.54,
+          40.379999999999995,
+          726.87
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0171",
+    "image": "images/H0171.jpg",
+    "claim": "A male child wrinkles his nose.",
+    "coord_width": 611.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          27.0,
+          86.0,
+          569.0,
+          486.0
+        ]
+      },
+      {
+        "role": "agentpart",
+        "box_xyxy": [
+          233.0,
+          131.0,
+          363.0,
+          294.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0172",
+    "image": "images/H0172.jpg",
+    "claim": "There is a bag.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          70.0,
+          328.0,
+          237.0,
+          499.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0173",
+    "image": "images/H0173.jpg",
+    "claim": "There is a fork.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          2.0,
+          77.0,
+          373.0,
+          499.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0174",
+    "image": "images/H0174.jpg",
+    "claim": "The bread is corn.",
+    "coord_width": 640.0,
+    "coord_height": 481.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0175",
+    "image": "images/H0175.jpg",
+    "claim": "There are 2 beds.",
+    "coord_width": 612.0,
+    "coord_height": 612.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          10.98,
+          282.4,
+          340.3,
+          602.12
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          353.45,
+          246.27,
+          606.5,
+          599.71
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0176",
+    "image": "images/H0176.jpg",
+    "claim": "A bee emerges from a compartment.",
+    "coord_width": 512.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          112.0,
+          206.0,
+          464.0,
+          424.0
+        ]
+      },
+      {
+        "role": "source",
+        "box_xyxy": [
+          84.0,
+          198.0,
+          301.0,
+          517.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0177",
+    "image": "images/H0177.jpg",
+    "claim": "The trolley most likely transports tourists...",
+    "coord_width": 486.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0178",
+    "image": "images/H0178.jpg",
+    "claim": "The doors is closed.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          279.1666666666667,
+          153.33333333333331,
+          303.5,
+          239.33333333333334
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0179",
+    "image": "images/H0179.jpg",
+    "claim": "There is a bench.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          0.0,
+          500.0,
+          375.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0180",
+    "image": "images/H0180.jpg",
+    "claim": "Umbrellas are being used today for sun.",
+    "coord_width": 640.0,
+    "coord_height": 495.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0181",
+    "image": "images/H0181.jpg",
+    "claim": "The white substance in the middle of the plate is used for rubbing.",
+    "coord_width": 640.0,
+    "coord_height": 360.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0182",
+    "image": "images/H0182.jpg",
+    "claim": "The fruit used for decorating is oranges.",
+    "coord_width": 640.0,
+    "coord_height": 500.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0183",
+    "image": "images/H0183.jpg",
+    "claim": "There is a cheese.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          61.0,
+          364.0,
+          109.0,
+          413.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0184",
+    "image": "images/H0184.jpg",
+    "claim": "The word written at the very bottom left of the right page is \"antipasti\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          555.26,
+          588.49,
+          629.3299999999999,
+          605.77
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0185",
+    "image": "images/H0185.jpg",
+    "claim": "The table is below the plate.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          1.0,
+          1.0,
+          500.0,
+          375.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          161.0,
+          95.0,
+          453.0,
+          338.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0186",
+    "image": "images/H0186.jpg",
+    "claim": "The pizza is cut into small pieces to trash.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0187",
+    "image": "images/H0187.jpg",
+    "claim": "The urinal is round.",
+    "coord_width": 500.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          408.0,
+          290.0,
+          490.0,
+          425.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0188",
+    "image": "images/H0188.jpg",
+    "claim": "The animal is playing soccer.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0189",
+    "image": "images/H0189.jpg",
+    "claim": "The bikers shown here will have hot dogs for lunch today.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0190",
+    "image": "images/H0190.jpg",
+    "claim": "The board is a snow board.",
+    "coord_width": 511.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0191",
+    "image": "images/H0191.jpg",
+    "claim": "A man burns an air conditioner.",
+    "coord_width": 873.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          13.0,
+          6.0,
+          654.0,
+          502.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          12.0,
+          116.0,
+          868.0,
+          508.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0192",
+    "image": "images/H0192.jpg",
+    "claim": "The letter on the mug at the bottom left is \"l\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          76.2,
+          443.8,
+          235.86,
+          644.6700000000001
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0193",
+    "image": "images/H0193.jpg",
+    "claim": "A man shovels snow.",
+    "coord_width": 769.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          121.0,
+          72.0,
+          599.0,
+          318.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          1.0,
+          121.0,
+          767.0,
+          358.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0194",
+    "image": "images/H0194.jpg",
+    "claim": "A woman trains a female child.",
+    "coord_width": 772.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          279.0,
+          61.0,
+          532.0,
+          511.0
+        ]
+      },
+      {
+        "role": "boringthing",
+        "box_xyxy": [
+          0.0,
+          94.0,
+          224.0,
+          510.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0195",
+    "image": "images/H0195.jpg",
+    "claim": "There are 3 spoons.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          263.92,
+          257.49,
+          359.03000000000003,
+          480.0
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          199.26,
+          148.91,
+          259.6
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          41.95,
+          101.03,
+          165.51,
+          211.38
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0196",
+    "image": "images/H0196.jpg",
+    "claim": "A man tows a jump rope.",
+    "coord_width": 512.0,
+    "coord_height": 685.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          112.0,
+          140.0,
+          367.0,
+          628.0
+        ]
+      },
+      {
+        "role": "obstacle",
+        "box_xyxy": [
+          113.0,
+          62.0,
+          367.0,
+          366.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0197",
+    "image": "images/H0197.jpg",
+    "claim": "A policeman arrests an old man.",
+    "coord_width": 771.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          220.0,
+          17.0,
+          769.0,
+          511.0
+        ]
+      },
+      {
+        "role": "suspect",
+        "box_xyxy": [
+          308.0,
+          132.0,
+          479.0,
+          477.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0198",
+    "image": "images/H0198.jpg",
+    "claim": "The black structure is used for house planes.",
+    "coord_width": 640.0,
+    "coord_height": 425.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0199",
+    "image": "images/H0199.jpg",
+    "claim": "There is an orange.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          156.0,
+          135.0,
+          262.0,
+          246.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0200",
+    "image": "images/H0200.jpg",
+    "claim": "There is a zebra.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          119.0,
+          61.0,
+          298.0,
+          267.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0201",
+    "image": "images/H0201.jpg",
+    "claim": "The seat is used for showering.",
+    "coord_width": 400.0,
+    "coord_height": 533.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0202",
+    "image": "images/H0202.jpg",
+    "claim": "4 trucks are in the picture.",
+    "coord_width": 640.0,
+    "coord_height": 427.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          293.32,
+          165.9,
+          584.72,
+          314.96000000000004
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.86,
+          127.2,
+          58.44,
+          306.31
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          63.22,
+          135.31,
+          263.96000000000004,
+          309.44
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0203",
+    "image": "images/H0203.jpg",
+    "claim": "There are 2 sheep.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          178.2,
+          211.16,
+          636.5699999999999,
+          474.85
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          18.58,
+          85.51,
+          343.74,
+          292.99
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0204",
+    "image": "images/H0204.jpg",
+    "claim": "There is a desk.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          2.0,
+          280.0,
+          861.0,
+          630.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0205",
+    "image": "images/H0205.jpg",
+    "claim": "The tower is used for alien signals.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0206",
+    "image": "images/H0206.jpg",
+    "claim": "The web address printed on the plane is \"airberlin.com\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          381.0,
+          369.01,
+          527.16,
+          418.28
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0207",
+    "image": "images/H0207.jpg",
+    "claim": "A professor counts as a student.",
+    "coord_width": 769.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          471.0,
+          88.0,
+          677.0,
+          510.0
+        ]
+      },
+      {
+        "role": "audience",
+        "box_xyxy": [
+          0.0,
+          255.0,
+          212.0,
+          486.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0208",
+    "image": "images/H0208.jpg",
+    "claim": "The cup is ceramic.",
+    "coord_width": 500.0,
+    "coord_height": 500.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          314.16666666666663,
+          147.5,
+          452.6666666666667,
+          261.8333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0209",
+    "image": "images/H0209.jpg",
+    "claim": "The transportation is air.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0210",
+    "image": "images/H0210.jpg",
+    "claim": "A girl reads a book.",
+    "coord_width": 512.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          117.0,
+          102.0,
+          510.0,
+          403.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          213.0,
+          249.0,
+          292.0,
+          310.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0211",
+    "image": "images/H0211.jpg",
+    "claim": "There are 3 vases.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          99.24,
+          235.15,
+          199.55,
+          464.9
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          271.82,
+          259.96,
+          409.89,
+          474.61
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          463.82,
+          212.49,
+          587.87,
+          473.53000000000003
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0212",
+    "image": "images/H0212.jpg",
+    "claim": "The dog is in the basket to for sale.",
+    "coord_width": 425.0,
+    "coord_height": 640.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0213",
+    "image": "images/H0213.jpg",
+    "claim": "A person burns wood.",
+    "coord_width": 512.0,
+    "coord_height": 569.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          306.0,
+          0.0,
+          510.0,
+          152.0
+        ]
+      },
+      {
+        "role": "substance",
+        "box_xyxy": [
+          62.0,
+          133.0,
+          511.0,
+          566.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0214",
+    "image": "images/H0214.jpg",
+    "claim": "A male child smells the flow.",
+    "coord_width": 547.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          0.0,
+          0.0,
+          331.0,
+          508.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          310.0,
+          343.0,
+          500.0,
+          504.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0215",
+    "image": "images/H0215.jpg",
+    "claim": "There are 7 toilets.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          163.98,
+          288.01,
+          251.57999999999998,
+          389.85
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          103.55,
+          270.41,
+          177.98000000000002,
+          350.23
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          60.68,
+          258.42,
+          122.44,
+          328.85
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          266.03,
+          312.6,
+          359.68999999999994,
+          418.35
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          392.63,
+          338.52,
+          506.97,
+          474.42999999999995
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0216",
+    "image": "images/H0216.jpg",
+    "claim": "The drink is above the napkins.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          10.0,
+          216.0,
+          280.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          10.0,
+          207.0,
+          225.0,
+          364.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0217",
+    "image": "images/H0217.jpg",
+    "claim": "There are 5 giraffes.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          191.59,
+          128.33,
+          208.53,
+          203.35000000000002
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          122.52,
+          141.2,
+          172.03,
+          196.10999999999999
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          362.42,
+          164.09,
+          384.23,
+          206.88
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          333.09,
+          162.53,
+          359.08,
+          207.44
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          308.71,
+          152.22,
+          352.51,
+          207.16
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0218",
+    "image": "images/H0218.jpg",
+    "claim": "The basket is empty.",
+    "coord_width": 500.0,
+    "coord_height": 357.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          245.0,
+          15.0,
+          487.0,
+          337.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0219",
+    "image": "images/H0219.jpg",
+    "claim": "7 bottles of beer are there.",
+    "coord_width": 500.0,
+    "coord_height": 375.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          185.99,
+          264.94,
+          212.75,
+          365.18
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          160.2,
+          258.3,
+          189.76999999999998,
+          356.24
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          141.97,
+          248.85,
+          166.13,
+          346.45
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          125.93,
+          246.16,
+          141.09,
+          334.78999999999996
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          103.05,
+          234.99,
+          118.28999999999999,
+          319.52
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          92.76,
+          230.22,
+          107.69,
+          311.17
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          75.59,
+          225.64,
+          94.38,
+          303.87
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          114.71,
+          243.38,
+          130.59,
+          326.32
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0220",
+    "image": "images/H0220.jpg",
+    "claim": "The chair is brown.",
+    "coord_width": 500.0,
+    "coord_height": 333.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          222.5,
+          247.5,
+          312.66666666666663,
+          331.8333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0221",
+    "image": "images/H0221.jpg",
+    "claim": "A man forages a berry.",
+    "coord_width": 768.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          287.0,
+          160.0,
+          767.0,
+          376.0
+        ]
+      },
+      {
+        "role": "item",
+        "box_xyxy": [
+          326.0,
+          254.0,
+          364.0,
+          278.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0222",
+    "image": "images/H0222.jpg",
+    "claim": "There is a ostrich.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          116.0,
+          139.0,
+          363.0,
+          269.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0223",
+    "image": "images/H0223.jpg",
+    "claim": "There are 6 kites.",
+    "coord_width": 427.0,
+    "coord_height": 640.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          47.01,
+          430.6,
+          215.04999999999998,
+          535.75
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          78.71,
+          225.95,
+          107.60999999999999,
+          239.14
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          100.02,
+          115.79,
+          191.26999999999998,
+          187.78
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          140.83,
+          87.79,
+          242.60000000000002,
+          193.06
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          188.12,
+          134.63,
+          239.93,
+          174.85999999999999
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0224",
+    "image": "images/H0224.jpg",
+    "claim": "The cheese is to the right of the container.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          181.0,
+          26.0,
+          487.0,
+          251.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          0.0,
+          110.0,
+          91.0,
+          279.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0225",
+    "image": "images/H0225.jpg",
+    "claim": "The door is closed.",
+    "coord_width": 500.0,
+    "coord_height": 374.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          86.0,
+          0.0,
+          334.0,
+          369.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0226",
+    "image": "images/H0226.jpg",
+    "claim": "There are 1 umbrellas.",
+    "coord_width": 640.0,
+    "coord_height": 429.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          289.7,
+          187.29,
+          365.21,
+          225.04999999999998
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0227",
+    "image": "images/H0227.jpg",
+    "claim": "A man dials a cellular telephone.",
+    "coord_width": 512.0,
+    "coord_height": 822.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          148.0,
+          111.0,
+          330.0,
+          769.0
+        ]
+      },
+      {
+        "role": "tool",
+        "box_xyxy": [
+          208.0,
+          149.0,
+          229.0,
+          182.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0228",
+    "image": "images/H0228.jpg",
+    "claim": "A bear destroys a cooler.",
+    "coord_width": 851.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          468.0,
+          172.0,
+          762.0,
+          458.0
+        ]
+      },
+      {
+        "role": "destroyeditem",
+        "box_xyxy": [
+          679.0,
+          334.0,
+          824.0,
+          443.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0229",
+    "image": "images/H0229.jpg",
+    "claim": "There are 4 bowls.",
+    "coord_width": 480.0,
+    "coord_height": 640.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          233.51,
+          247.21,
+          456.94,
+          472.07000000000005
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          163.26,
+          22.23,
+          402.15,
+          263.36
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          40.73,
+          202.86,
+          242.39,
+          402.12
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          60.4,
+          398.38,
+          297.71,
+          632.81
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0230",
+    "image": "images/H0230.jpg",
+    "claim": "The wineglass is to the right of a bread.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          3.0,
+          15.0,
+          174.0,
+          294.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          194.0,
+          115.0,
+          412.0,
+          217.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0231",
+    "image": "images/H0231.jpg",
+    "claim": "The man is to the right of the stove.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          151.0,
+          74.0,
+          307.0,
+          497.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          68.0,
+          234.0,
+          136.0,
+          387.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0232",
+    "image": "images/H0232.jpg",
+    "claim": "The building is in front of the giraffe.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          236.0,
+          394.0,
+          290.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          292.0,
+          140.0,
+          406.0,
+          310.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0233",
+    "image": "images/H0233.jpg",
+    "claim": "7 elephants are shown.",
+    "coord_width": 640.0,
+    "coord_height": 458.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          168.61,
+          195.89,
+          360.86,
+          345.57
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          359.52,
+          215.57,
+          510.26,
+          318.78
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          425.07,
+          177.02,
+          607.24,
+          304.65
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          311.91,
+          190.17,
+          424.38,
+          243.91
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          322.88,
+          234.94,
+          363.52,
+          317.44
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          93.66,
+          253.19,
+          224.37,
+          340.67
+        ]
+      },
+      {
+        "role": "subject",
+        "box_xyxy": [
+          42.62,
+          214.44,
+          184.22,
+          296.51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0234",
+    "image": "images/H0234.jpg",
+    "claim": "The dog is behind the bench.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          244.0,
+          152.0,
+          448.0,
+          345.0
+        ]
+      },
+      {
+        "role": "reference_object",
+        "box_xyxy": [
+          13.0,
+          130.0,
+          497.0,
+          323.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0235",
+    "image": "images/H0235.jpg",
+    "claim": "This service is internet.",
+    "coord_width": 640.0,
+    "coord_height": 264.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0236",
+    "image": "images/H0236.jpg",
+    "claim": "The fireplace is brick.",
+    "coord_width": 500.0,
+    "coord_height": 236.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          410.0,
+          73.33333333333333,
+          498.5,
+          227.66666666666663
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0237",
+    "image": "images/H0237.jpg",
+    "claim": "The phone by the shower is used for for help.",
+    "coord_width": 640.0,
+    "coord_height": 480.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0238",
+    "image": "images/H0238.jpg",
+    "claim": "There is a monkey.",
+    "coord_width": null,
+    "coord_height": null,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          1.0,
+          304.0,
+          243.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0239",
+    "image": "images/H0239.jpg",
+    "claim": "The time displayed on the lcd clock is \"8:48\".",
+    "coord_width": 1024.0,
+    "coord_height": 683.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          426.55,
+          408.01,
+          679.6800000000001,
+          560.85
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0240",
+    "image": "images/H0240.jpg",
+    "claim": "The title of the book is \"dennis\".",
+    "coord_width": 1024.0,
+    "coord_height": 576.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          328.37,
+          10.7,
+          517.04,
+          113.64
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0241",
+    "image": "images/H0241.jpg",
+    "claim": "A man tills up a cultivator.",
+    "coord_width": 685.0,
+    "coord_height": 512.0,
+    "evidence_boxes": [
+      {
+        "role": "agent",
+        "box_xyxy": [
+          286.0,
+          122.0,
+          407.0,
+          363.0
+        ]
+      },
+      {
+        "role": "tool",
+        "box_xyxy": [
+          268.0,
+          242.0,
+          592.0,
+          510.0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0242",
+    "image": "images/H0242.jpg",
+    "claim": "The website on the powerpoint is \"beckycortino.me\".",
+    "coord_width": 1024.0,
+    "coord_height": 686.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          389.74,
+          397.59,
+          544.4200000000001,
+          423.12
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0243",
+    "image": "images/H0243.jpg",
+    "claim": "The water is blue.",
+    "coord_width": 500.0,
+    "coord_height": 391.0,
+    "evidence_boxes": [
+      {
+        "role": "subject",
+        "box_xyxy": [
+          0.0,
+          28.333333333333332,
+          498.5,
+          291.8333333333333
+        ]
+      }
+    ]
+  },
+  {
+    "id": "H0244",
+    "image": "images/H0244.jpg",
+    "claim": "The purpose of the gold and black object is improve reception.",
+    "coord_width": 333.0,
+    "coord_height": 500.0,
+    "evidence_boxes": []
+  },
+  {
+    "id": "H0245",
+    "image": "images/H0245.jpg",
+    "claim": "The last word on the page is \"boom!\".",
+    "coord_width": 1024.0,
+    "coord_height": 681.0,
+    "evidence_boxes": [
+      {
+        "role": "text",
+        "box_xyxy": [
+          815.33,
+          415.66,
+          937.59,
+          445.3
+        ]
+      }
+    ]
+  }
+]

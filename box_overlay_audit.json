@@ -1,0 +1,7 @@
+{
+  "samples": 245,
+  "samples_with_at_least_one_box": 210,
+  "samples_without_box": 35,
+  "total_boxes": 379,
+  "max_boxes_on_one_sample": 8
+}

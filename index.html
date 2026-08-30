@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>MDCEG Human Validation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <section id="welcome" class="card welcome-card">
+      <div class="eyebrow">MDCEG Human Validation</div>
+      <h1>Image–Claim Verification Study</h1>
+      <p class="lead">Judge whether each claim is supported, contradicted, or cannot be determined from the visible image evidence.</p>
+      <div class="rules compact-rules">
+        <p><strong>No Conflict</strong> — visible evidence supports the claim.</p>
+        <p><strong>Conflict</strong> — visible evidence clearly contradicts a key fact.</p>
+        <p><strong>Insufficient Information</strong> — the image does not provide enough evidence to decide.</p>
+        <div class="note"><strong>Target boxes:</strong> red boxes indicate dataset-provided target/evidence region(s) relevant to the claim. They do not reveal the correct decision.</div>
+        <div class="note"><strong>Important:</strong> “Not visible” ≠ “visibly false.” Do not use search engines, AI assistants, or discuss answers during formal annotation.</div>
+      </div>
+      <label class="field compact-field"><span>Annotator ID</span><input id="annotatorId" autocomplete="off" placeholder="e.g. A01" maxlength="32" /></label>
+      <button id="startBtn" class="primary">Start / Resume</button>
+      <p class="privacy">Responses are saved locally in this browser until CSV export.</p>
+    </section>
+
+    <section id="study" class="hidden study-screen">
+      <header class="topbar">
+        <div class="brand"><div class="eyebrow">MDCEG Human Validation</div><div id="who"></div></div>
+        <div class="shortcut-strip">
+          <span><kbd>1</kbd> Conflict</span><span><kbd>2</kbd> No Conflict</span><span><kbd>3</kbd> II</span>
+          <span><kbd>H</kbd>/<kbd>M</kbd>/<kbd>L</kbd> Confidence</span><span><kbd>Enter</kbd> Save & Next</span><span><kbd>←</kbd> Previous</span>
+        </div>
+        <div class="progress-wrap"><div id="progressText"></div><div class="progress"><div id="progressBar"></div></div></div>
+      </header>
+
+      <article class="card sample-card">
+        <div class="sample-head"><span id="sampleId"></span><span id="savedState" class="saved-state">Unsaved</span></div>
+        <div class="main-grid">
+          <section class="visual-panel">
+            <div class="image-wrap">
+              <div id="imageStage" class="image-stage">
+                <img id="sampleImage" alt="Study image" />
+                <svg id="boxOverlay" class="box-overlay" aria-hidden="true"></svg>
+              </div>
+              <div id="imageError" class="image-error hidden">Image could not be loaded. Please report this sample ID and do not guess.</div>
+            </div>
+          </section>
+
+          <section class="decision-panel">
+            <div class="claim-box"><div class="claim-label">Claim</div><div id="claimText" class="claim"></div></div>
+            <fieldset><legend>Decision</legend><div class="choices decision-choices">
+              <button type="button" data-decision="conflict"><span>Conflict</span><kbd>1</kbd></button>
+              <button type="button" data-decision="no_conflict"><span>No Conflict</span><kbd>2</kbd></button>
+              <button type="button" data-decision="insufficient_information"><span>Insufficient Information</span><kbd>3</kbd></button>
+            </div></fieldset>
+            <fieldset><legend>Confidence</legend><div class="choices confidence-choices">
+              <button type="button" data-confidence="high"><span>High</span><kbd>H</kbd></button>
+              <button type="button" data-confidence="medium"><span>Medium</span><kbd>M</kbd></button>
+              <button type="button" data-confidence="low"><span>Low</span><kbd>L</kbd></button>
+            </div></fieldset>
+            <label class="field comment-field"><span>Optional comment</span><textarea id="comment" rows="2" placeholder="Only if ambiguous or unusual"></textarea></label>
+            <div class="nav"><button id="prevBtn" class="secondary">← Previous</button><button id="saveNextBtn" class="primary">Save & Next <kbd>Enter</kbd></button></div>
+          </section>
+        </div>
+      </article>
+
+      <section id="done" class="card done-card hidden"><h2>Annotation complete</h2><p>Please export your results and send the CSV file to the study organizer.</p><button id="exportBtn" class="primary">Export Results CSV</button></section>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
